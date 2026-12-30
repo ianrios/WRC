@@ -42,7 +42,45 @@
       "sp": "",
       "yt": "https://www.youtube.com/watch?v=EJ22KghawOY&list=OLAK5uy_k7zPaFejBQ97IoanwDQ8xY1v2mq_29edY",
       "ap": "https://music.apple.com/us/album/explore-remixes/1839413435"
-    }
+    },
+    "tracklist": [
+      {
+        "track_number": 1,
+        "title": "EXPLORE (whythough? Original Mix)",
+        "local_path": "explore",
+        "artist_ids": [1],
+        "duration": "",
+        "audio": "",
+        "links": {
+          "bc": "https://whyrecordcompany.bandcamp.com/track/explore-whythough-original-mix",
+          "ap": "https://music.apple.com/us/album/explore-whythough-original-mix/1839413435?i=1839413436"
+        }
+      },
+      {
+        "track_number": 2,
+        "title": "DUO (Eugene Umlor Remix)",
+        "local_path": "duo-eugene-umlor-remix",
+        "artist_ids": [2],
+        "duration": "",
+        "audio": "",
+        "links": {
+          "bc": "https://whyrecordcompany.bandcamp.com/track/duo-eugene-umlor-remix",
+          "ap": "https://music.apple.com/us/album/duo-eugene-umlor-remix/1839413435?i=1839413437"
+        }
+      },
+      {
+        "track_number": 3,
+        "title": "ENDZ (Tilt Shift Remix)",
+        "local_path": "endz-tilt-shift-remix",
+        "artist_ids": [6],
+        "duration": "",
+        "audio": "",
+        "links": {
+          "bc": "https://whyrecordcompany.bandcamp.com/track/endz-tilt-shift-remix",
+          "ap": "https://music.apple.com/us/album/endz-tilt-shift-remix/1839413435?i=1839413438"
+        }
+      }
+    ]
   },
   {
     "name": "The Six Year Summer",

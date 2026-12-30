@@ -9,9 +9,10 @@ import playlistData from "../../constants/playlistData.json";
 import artistData from "../../constants/artistData.json";
 import "./ReleasePage.scss";
 import { mappedPTag, mappedLinks } from "../../utilities/maps";
+import { Tracklist } from "../Tracklist";
 
 export function ReleasePage() {
-  const { name } = useParams();
+  const { name, songName } = useParams();
 
   const currRelease = [
     ...releaseData,
@@ -190,6 +191,17 @@ export function ReleasePage() {
                   </div>
                 </div>
               </div>
+              {currRelease.tracklist && currRelease.tracklist.length > 0 && (
+                <div className="row">
+                  <div className="col">
+                    <Tracklist
+                      tracks={currRelease.tracklist}
+                      releasePath={currRelease.local_path}
+                      highlightedSong={songName}
+                    />
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </>

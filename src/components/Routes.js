@@ -47,6 +47,9 @@ export function Routes() {
       <Route path="/releases">
         <Releases />
       </Route>
+      <Route path="/release/:name/:songName">
+        <ReleasePage />
+      </Route>
       <Route path="/release/:name">
         <ReleasePage />
       </Route>
