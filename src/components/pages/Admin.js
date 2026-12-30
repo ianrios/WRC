@@ -5,6 +5,7 @@ import {
   setFeatureFlag,
   FEATURE_FLAG_DESCRIPTIONS,
 } from "../../utils/featureFlags";
+import { DataHealthDashboard } from "./DataHealthDashboard";
 import "./Admin.scss";
 
 // TODO: actually use a hashed string here so that i dont commit the password to the repo
@@ -116,6 +117,14 @@ export function Admin() {
         <button onClick={handleLogout} className="admin-logout">
           Logout
         </button>
+      </div>
+
+      <div className="admin-section">
+        <h2>Data Health</h2>
+        <p className="admin-description">
+          Fields missing from JSON constants. Red badges are required; yellow are optional.
+        </p>
+        <DataHealthDashboard />
       </div>
 
       <div className="admin-section">

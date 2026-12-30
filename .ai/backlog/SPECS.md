@@ -73,9 +73,8 @@ Long Term:
 - agent access to ticket system (can directly modify code) vs user access to ticket system (needs ui) - do we need a database with an api that allow both to interact? set true rules for ticket status, deletion, etc.?
 - agent managed integrations to update our system when externally depended on systems change (instagram features, hootsuite api, etc.)
 - agent managed agents to determine what model to use for what task (needs to have access to internet for external live updating news and information/ docs) - hr director
-- investigate what postiz is
 - agent can spawn subagent out
-
+- use postiz
 
 ## ideas
 - create "human" / "people" page that links people to everything they worked on (composer, remixer, visual artist, mixer, etc)
